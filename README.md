@@ -1,48 +1,73 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D20,50:172747,100:39476D&height=220&section=header&text=Earendel&fontSize=68&fontColor=E8E8F5&fontAlignY=38&animation=twinkling&desc=Somewhere%20between%20stars%20and%20dreams&descSize=16&descAlignY=60&descColor=C5CBE0" width="100%" />
+# Bihao Chen
 
-### ☾ Welcome to My Little Universe ☽
+**Undergraduate Student in Physics | University of Science and Technology of China (USTC)**
 
-*A quiet corner among the stars.*
+I am an undergraduate student in Physics at the University of Science and Technology of China (USTC), expected to graduate in 2029. My current research interests lie in **theoretical soft matter physics**, particularly quasicrystals, liquid crystals, and the numerical study of complex physical systems.
 
-✧ Exploring · Dreaming · Creating ✧
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3500&pause=1000&color=C5CBE0&center=true&vCenter=true&width=500&lines=Every+star+has+its+own+story.;Somewhere+in+the+universe%2C+I+am+writing+mine." alt="Typing SVG" />
-
-</div>
+I am interested in understanding the physical principles underlying complex structures through theoretical analysis, numerical computation, and experimental investigation.
 
 ---
 
-## ✦ About Me
+## Education
 
-Hello, I'm **Earendel**.
+**University of Science and Technology of China (USTC)**  
+B.S. in Physics | 2025–2029 (Expected)
 
-Welcome to my little universe.
+- **GPA:** 3.73 / 4.3
+- **Academic Ranking:** 32 / 199
+- **Selected Coursework:** Classical Mechanics, Thermodynamics and Statistical Physics, Solid State Physics, Atomic Physics
 
-A space for curiosity, imagination, and endless possibilities.
+## Research Experience
 
-I believe that every small discovery is another star lighting up the sky.
+### Theoretical Research on Quasicrystals
+**Research Group of Prof. Ning Xu, USTC** | October 2026–Present
 
-## ☽ My Universe
+- Conducting theoretical and numerical investigations in two ongoing projects related to quasicrystals.
+- Reproduced previous theoretical and computational work related to glass dynamics.
+- Developing and maintaining research codebases for numerical investigations.
+- Investigating structural properties and their underlying physical mechanisms through theoretical analysis and numerical computation.
 
-| ✧ | Constellation |
-|:---:|:---|
-| 📖 | Literature & Stories |
-| 🌌 | Astronomy & The Universe |
-| 🎨 | Art & Aesthetics |
-| 💻 | Technology & Exploration |
+### Experimental Research on Liquid Crystals
+**Research Group of Prof. Chenhui Peng, USTC** | April–September 2026
 
-## ✨ A Little Thought
+- Reproduced experimental research on topological defects in liquid crystals, participating in the workflow from glass substrate preparation and sample fabrication to experimental measurements.
+- Gained hands-on experience in experimental troubleshooting and resolving routine instrument issues.
+- Participated in regular group meetings and delivered research presentations in English.
+- Developed a custom ParaView tool to generate cross-sectional views perpendicular to liquid crystal disclination lines.
 
-> "Look up at the stars and not down at your feet. Try to make sense of what you see, and wonder about what makes the universe exist."
+## Selected Project
 
-<div align="center">
+### Campus Bicycle Flow Modeling Project
+**Science and Society Seminar, USTC** | 2025–2026
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:172747,100:080D20&height=100&section=footer&text=Ad%20astra%20per%20aspera&fontSize=22&fontColor=D8DDF0&fontAlignY=55" width="100%" />
+- Made major contributions to a three-member project investigating bicycle flow dynamics on campus.
+- Independently developed Python scripts to implement computational simulations based on a physical modeling framework.
+- Conducted experimental measurements, processed simulation data, and performed statistical analysis on more than 170,000 simulated data points.
+- Received Third Prize in the associated student research paper competition.
 
-*✧ Made with curiosity, somewhere under the stars. ✧*
+## Honors & Awards
 
-</div>
+- **USTC Outstanding Student Scholarship (Silver Award)**
+- **Third Prize**, Student Research Paper Competition, USTC
+- **First Prize**, Zhejiang Provincial Division, National Biology Olympiad for Middle School Students
+- **First Prize**, Zhejiang Provincial Hailiang Cup Geography Knowledge Competition
+- **First Prize**, Zhejiang Provincial Division, FLTRP Cup English Public Speaking Contest
+
+## Technical Skills
+
+- **Programming:** Python
+- **Scientific Computing & Visualization:** Mathematica, ParaView
+- **Tools:** Linux, LaTeX
+- **Research:** Numerical simulation, experimental methods, scientific data analysis
+
+## Languages
+
+- **Chinese:** Native
+- **English:** TOEFL iBT 5.0/6 (CEFR C1), September 2026
+- **German:** Elementary proficiency; currently studying
+
+## Contact
+
+- **Email:** cbh2007@mail.ustc.edu.cn
+- **GitHub:** [EarendelC](https://github.com/EarendelC)
