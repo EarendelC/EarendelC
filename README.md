@@ -17,6 +17,7 @@ B.S. in Physics | 2025–2029 (Expected)
 - **GPA:** 3.73 / 4.3
 - **Academic Ranking:** 32 / 199
 - **Selected Coursework:** Classical Mechanics, Thermodynamics and Statistical Physics, Solid State Physics, Atomic Physics
+- Earned a **4.0** in Atomic Physics, a course normally taken by second-year students, while enrolled as a first-year undergraduate.
 
 ## Research Experience
 
@@ -35,6 +36,14 @@ B.S. in Physics | 2025–2029 (Expected)
 - Gained hands-on experience in experimental troubleshooting and resolving routine instrument issues.
 - Participated in regular group meetings and delivered research presentations in English.
 - Developed a custom ParaView tool to generate cross-sectional views perpendicular to liquid crystal disclination lines.
+
+## Teaching Experience
+
+### Incoming Teaching Assistant — Atomic Physics
+**University of Science and Technology of China (USTC)** | 2027
+
+- Formally appointed as an undergraduate teaching assistant for the Atomic Physics course.
+- Scheduled to begin teaching duties in 2027.
 
 ## Selected Project
 
